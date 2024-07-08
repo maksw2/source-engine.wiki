@@ -8,8 +8,10 @@ Add `i386` architecture to dpkg with `dpkg --add-architecture i386` command.
 
 Install `build-essential gcc-multilib g++-multilib pkg-config ccache` packages.
 
-### Required dependencies
+Required dependencies:  
 `libsdl2-dev:i386 libfreetype6-dev:i386 libfontconfig1-dev:i386 libopenal-dev:i386 libjpeg-dev:i386 libpng-dev:i386 libcurl4-gnutls-dev:i386 libbz2-dev:i386 libedit-dev:i386` for 64bit system.
+
+Follow [common build instructions](https://github.com/maksw2/source-engine/wiki/Building-instructions/#common-build-instructions-for-all-os).
 
 You can use `libcurl4-openssl-dev` or `libcurl4-nss-dev` instead of `libcurl4-gnutls-dev`.
 ### OPUS
@@ -32,13 +34,13 @@ Install `git python gcc gcc-multilib sdl2 freetype2 fontconfig zlib bzip2 libjpe
 
 For 32 bit install `lib32-gcc-libs lib32-sdl2 lib32-freetype2 lib32-fontconfig lib32-zlib lib32-bzip2 lib32-libjpeg lib32-libpng lib32-curl lib32-openal lib32-opus`
 
-Follow [common build instructions](https://github.com/maksw/source-engine/wiki/#common-build-instructions-for-all-os).
+Follow [common build instructions](https://github.com/maksw2/source-engine/wiki/Building-instructions/#common-build-instructions-for-all-os).
 ## Windows
 Install Visual Studio 2022 with MSVC v141 and Windows SDK from Visual Studio Installer. Or you can install full version of Visual Studio 2017 and use its MSVC 15.9
 
 Install [Python 3](https://python.org/downloads) and check `Add to Path`.
 
-Follow [common build instructions](https://github.com/nillerusr/source-engine/wiki/Source-Engine-(EN)#common-build-instructions-for-all-os).
+Follow [common build instructions](https://github.com/maksw2/source-engine/wiki/Building-instructions/#common-build-instructions-for-all-os).
 
 ## Common build instructions (For all OS)
 
